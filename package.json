@@ -1,0 +1,17 @@
+{
+  "name": "scribble-server",
+  "version": "1.0.0",
+  "description": "Real-time multiplayer drawing and guessing game server built on plain WebSockets",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["websocket", "ws", "game", "scribble", "nodejs"],
+  "license": "MIT",
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
